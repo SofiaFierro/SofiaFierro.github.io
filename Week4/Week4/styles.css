@@ -1,0 +1,112 @@
+/*
+.cardo-regular {
+  font-family: "Cardo", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cardo-bold {
+  font-family: "Cardo", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.cardo-regular-italic {
+  font-family: "Cardo", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+
+ .piazzolla-<uniquifier> {
+  font-family: "Piazzolla", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+*/
+
+* { 
+    --primaryClear: #f4faff; 
+    --primaryDark: #896a67; 
+    --emphasisColor: #7899d4;
+    --backColor: #31081f;
+    font-size: 12px; 
+    font-family: "Pizzolla", serif;
+}
+
+body{ 
+  padding: 0px; 
+  margin: 0px; 
+  background-color: var(--backColor);
+  color: #f4faff;
+}
+
+.hero{
+  position: sticky;
+  width: 100%;
+  background-color: #896a67;
+  text-align: center;
+  font-family: "Pizzolla", serif;
+  font-style: oblique;
+  padding: 15px;
+}
+
+h1{
+  font-size: 50px;
+  margin-bottom: 12px;
+}
+
+p{
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.description{
+  display: flex;
+  color: #f4faff;
+  font-family: "Pizzolla", serif;
+  flex-direction: column;
+}
+
+h2{
+  font-size: 40px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+
+.dashboard{
+  padding: 40px; 
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 400px 400px;
+  gap: 4px 4px;
+}
+
+.dashboard > div {
+  background-color: #f4faff;
+  font-family: "Pizzolla", serif;
+  font-size: 16px;
+  color: #31081f;
+  border-radius: 4px; 
+  padding: 12px; 
+}
+
+.dashboard > div > h3 {
+  margin-bottom: 4px; 
+  font-family: "Pizzolla", serif;
+  font-size: 20px;
+  font-style: bold;
+  color: #7899d4;
+  padding-bottom: 10px;
+}
+
+footer{
+  background-color: #7899d4;
+  font-family: "Pizzolla", serif;
+  font-style: oblique;
+  text-align: center;
+  font-size: 12px;
+  padding-bottom: 10px;
+}
